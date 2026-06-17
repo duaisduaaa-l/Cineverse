@@ -4,12 +4,18 @@ function Login() {
   const navigate = useNavigate();
 
   return (
-    <div>
-      <h1>Login Page</h1>
+    <div className="login-container">
+      <div className="login-card">
+        <h1>CineVerse 🎬</h1>
+        <p>Book your favourite movies instantly</p>
 
-      <button onClick={() => navigate("/dashboard")}>
-        Login
-      </button>
+        <input type="email" placeholder="Email" />
+        <input type="password" placeholder="Password" />
+
+        <button onClick={() => navigate("/dashboard")}>
+          Login
+        </button>
+      </div>
     </div>
   );
 }
